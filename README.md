@@ -19,3 +19,4 @@ Dikelola langsung sama **zippynx** sebagai bagian dari perjalanan belajar di dun
 Terus belajar, terus ngoding, dan jangan lupa nikmatin prosesnya.
 
 ✌️ *Keep learning, keep coding, stay santuyy cuyy!* 😎
+  
